@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width">
+  <title>Home</title>
+  <link href="style.css" rel="stylesheet" type="text/css" />
+  
+</head>
+
+<body>
+
+<div class="Logo">
+	<h1>L337 H4X</h1>
+</div>
+<div class="topnav">
+    <a class="active" href="Home.html">Home</a>
+    <a class="active" href="Others.html">Others</a>
+    <a class="active" href="Games.html">Games</a>
+    <a class="active" href="Contact_Us.html">Contact Us</a>
+</div>
+
+</style>
+</head>
+<body>
+
+</head>
+<body>
+
+<div class="timer">
+<h3 id="demo"></h3>
+
+<script>
+// Set the date we're counting down to
+var countDownDate = new Date("Jun 27, 2025 15:37:25").getTime();
+
+// Update the count down every 1 second
+var x = setInterval(function() {
+
+  // Get today's date and time
+  var now = new Date().getTime();
+    
+  // Find the distance between now and the count down date
+  var distance = countDownDate - now;
+    
+  // Time calculations for days, hours, minutes and seconds
+  var days = Math.floor(distance / (1000 * 60 * 60 * 24));
+  var hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+  var minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+  var seconds = Math.floor((distance % (1000 * 60)) / 1000);
+    
+  // Output the result in an element with id="demo"
+  document.getElementById("demo").innerHTML = days + "d " + hours + "h "
+  + minutes + "m " + seconds + "s ";
+    
+  // If the count down is over, write some text 
+  if (distance < 0) {
+    clearInterval(x);
+    document.getElementById("demo").innerHTML = "EXPIRED";
+  }
+}, 1000);
+</script>
+
+</div>
+</body>
+</html>
+</body>
+</html>
+
+<div class="gallery">
+  <div class = "flex-row">
+  <div class="content-left">
+     <p> Welcome to L337 H4X! 
+     </br></br></br>
+     We're an organisation which specialises in creating and distributing gaming related magazines for the enjoyment of our readers! We specialise specifically on older generation games, like Mario or Sonic, or newer games that have just been released. Each month one of our writer is selected at random to take their ideas forward and create a prototype game, we hope you will support both them and us! Enjoy your time on our website.
+     </br>  </br></p>
+  </div>
+    <div class="content-gap"></div>
+    <div class = "content-right">
+      <img src="images\1.png" alt="Vol.1" width="308.5" height="500">
+    </div>
+  </div>
+
+</div>
+<body>
+<div style="padding: 2rem; text-align: center;" id="quiz">
+<h1 style="color: var(--primary-purple);">Interactive Quiz</h1>
+<div id="question"></div>
+<div id="options"></div>
+</div>
+<script src="quiz.js"></script>
+
+  <div class="gallery">
+  <div class = "flex-row">
+  <div class="content-left">
+    <h2> Reviews</h2>
+    <p> Polly the Parrot - </br>
+	4/5, pretty good stuff on here tbh.</br></br>
+	Alex Cook - </br>
+	5/5, Website looks pretty good - love the images and use of colours</br></br>
+	Louis Downsworth - </br>
+	4/5, I thought this was the chrome download page... </br></br>
+	NotTheAdminAccount - </br>
+	5/5, entertaining and brought back some nostalgic memories</br></br>
+	pleasetypeusernamehere - </br>
+	1/5, not enough funny stuff imo</br></br>
+	Mark - </br>
+	2/5, decent but like nothing exciting for me</br></br>
+	Hackerkid2015 - </br>
+	0/5, no info abt hacking, disappointed</br></br>
+	Connor - </br>
+	3.5/5, alright website - hurt my eyes AHHHHH </br></br>
+	Isaac Gwinnell - </br>
+	<p class="p3">L</p>
+ </div>
+    <div class="content-gap"></div>
+    <div class = "content-right">
+      <img src="images\2.png" alt="Vol.2" width="308.5" height="500">
+    </div>
+  </div>
+
+</body>  
+
+</html>
+

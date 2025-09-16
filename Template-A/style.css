@@ -1,0 +1,107 @@
+html {
+  height: 100%;
+  width: 100%;
+}
+
+.topnav {
+  overflow: auto;
+  background-color: #333;
+}
+ 
+.topnav a {
+  float: left;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 20px 0px;
+  text-decoration: none;
+  font-size: 17px;
+  width: 25%;
+}
+ 
+.topnav a:hover {
+  background-color: white;
+  color: black;
+}
+ 
+.topnav a.active {
+  background-color: #9f34eb;
+  color: white;
+}
+.Logo {
+  overflow: auto;
+  background-color: #9f34eb;
+  color: white;
+  text-align: center;
+}
+
+    .gallery{
+      height:auto;
+      width:100%;
+      float: left;
+      border-width: 2px;
+      background-color: #e6e6e6;
+      border: solid grey var(--border-width);
+      gap: var(--border-width);
+    }
+    
+    .flex-row{
+      display:flex;
+      height:auto;
+      width:auto;
+      align-items:center;
+    }
+
+    .content-left{
+     flex:40%;
+
+    }
+
+    .content-gap{
+      flex:20%;
+      order: 2;
+    }
+
+    .content-right{
+      flex:40%;
+      order: 3;
+    }
+    .gallery img {
+      align-self: center;
+      place-self: center;
+      overflow: hidden;
+    }
+
+    .gallery img:hover {
+      transform: scale(1);
+      transition: transform ease 0.5s;
+      z-index: 100000;
+    }
+    .gallery img:not(:hover) {
+      transform: scale(0.714285714);
+      transition: transform ease 0.5s;
+      z-index: 100000;
+    }
+
+
+.p3 {
+  font-family: "wingdings";
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e6e6e6;
+}
+
+h3 {
+  text-align: center;
+  font-size: 60px;
+  margin-top: 0px;
+  color: white;
+}
+
+.timer {
+	background-color: black;
+	border-width: 2 em;
+	
+}
+	
